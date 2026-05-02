@@ -1,0 +1,48 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local editor and tool metadata
+.agents/
+.codex/
+.DS_Store
+Thumbs.db
+
+# Environment and local overrides
+.env
+.env.*
+*.local
+
+# Build, test, and coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+site/
+
+# ML / model artifacts
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.npz
+*.npy
+
+# Local datasets and large generated assets
+Data/
+lifestyle_dataset/
+voice_features_dataset/
